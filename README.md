@@ -125,10 +125,10 @@ Abra o Claude Code na pasta do seu projeto e chame a skill pelo nome, contando o
 /vibe-coding-ml Quero construir um modelo com os dados da pasta dados/.
 ```
 
-**Para passar da primeira para a segunda**, indique os arquivos que já foram gerados. Eles costumam ficar na pasta `relatorios_ml/`:
+**Para passar da primeira para a segunda**, chame a `vibe-coding-ml` na mesma pasta do projeto. Ela procura o `dataset_config.json` e o `00-dataset.html` e aproveita o que você já respondeu. Se os arquivos estiverem em outro lugar, informe o caminho:
 
 ```text
-/vibe-coding-ml Use o dataset_config.json e o 00-dataset.html da pasta relatorios_ml/ como ponto de partida.
+/vibe-coding-ml Use os arquivos da pasta minha_pasta/ como ponto de partida.
 ```
 
 Não sabe responder a alguma pergunta? Diga "não sei". As skills registram uma hipótese para você confirmar depois.
@@ -141,6 +141,10 @@ Não sabe responder a alguma pergunta? Diga "não sei". As skills registram uma 
 ## Como atualizar
 
 Na pasta `skills-vibe-coding-ml`, rode `git pull` e repita o comando de cópia da instalação. Isso substitui a versão instalada, inclusive mudanças que você tenha feito nela.
+
+## Licença
+
+[MIT](LICENSE). Você pode usar, modificar e compartilhar, inclusive comercialmente, desde que mantenha o aviso de autoria e a licença.
 
 ---
 
