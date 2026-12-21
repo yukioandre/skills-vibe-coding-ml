@@ -9,9 +9,11 @@ Conduza o aluno em português brasileiro, com linguagem simples. Deixe o trabalh
 
 ## Início
 
-Leia o contexto e liste os arquivos disponíveis sem expor dados pessoais. Pergunte apenas o que ainda faltar.
+Leia o contexto e liste os arquivos disponíveis sem expor dados pessoais.
 
 Procure `dataset_config.json` e `00-dataset.html`, gerados pela skill `orienta-dataset-ml`, na pasta do projeto e em `relatorios_ml/`. Se existirem, leia-os, use-os como ponto de partida da Etapa 1, não repita perguntas já respondidas e confirme com o aluno as premissas pendentes. Se não existirem, siga normalmente.
+
+Pergunte apenas o que ainda faltar:
 
 - O que você sabe sobre o projeto e o que gostaria de prever?
 - É para uma competição ou para uso real na empresa?
